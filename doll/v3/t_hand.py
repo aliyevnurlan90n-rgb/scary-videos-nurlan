@@ -1,0 +1,3 @@
+import sys; sys.path.insert(0,'/home/user/scary-videos-nurlan/doll/v3'); from sets import *
+clear(); s=setup(360,640,6); s.cycles.adaptive_threshold=.12; s.cycles.max_bounces=3; c=cam((0,-.42,1.0),(0,1,1.0),25); H=Hand("#e9cdb0","#46603f","#93a284"); box("w",-2,2,1.2,1.3,0,3,pbr("decrepit_wallpaper",.5,(.55,.72,.86),1.2,.6,1.05)); light("AREA",(-.6,-.7,1.7),9,to=(0,0,1),size=.9,color=(1,.93,.84)); light("AREA",(.8,-.5,.8),3,to=(0,.2,1),size=1.4,color=(.55,.68,1))
+for i,(e,g) in enumerate((((0,)*6,0),((1,0,0,0,0,0),0),((1,1,.5,0,0,0),0),((1,1,1,1,1,0),0),((1,1,1,1,1,1),1))): H.pose((0,0,1.0),(0,0,0),e,(.03,.10,-.30),g); s.render.filepath=f"/home/user/scary-videos-nurlan/doll/o/v3t/h{i}.jpg"; bpy.ops.render.render(write_still=True)

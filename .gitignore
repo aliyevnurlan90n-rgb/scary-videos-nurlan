@@ -1,0 +1,15 @@
+# installed packages
+node_modules
+.venv
+real/.venv
+__pycache__/
+*.pyc
+# build output: rendered pictures and working videos
+out
+doll/o
+models
+/*.mp4
+# never save keys
+.env*
+*.pem
+*.key

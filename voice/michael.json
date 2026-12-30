@@ -1,0 +1,113 @@
+{
+ "dur": 50.511,
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "Your doorbell camera just caught someone walking into your house.",
+   "a": 0.12,
+   "b": 3.636
+  },
+  {
+   "id": "hook2",
+   "text": "It's you.",
+   "a": 3.856,
+   "b": 4.721
+  },
+  {
+   "id": "bed",
+   "text": "But you've been in bed for two hours.",
+   "a": 5.321,
+   "b": 7.243
+  },
+  {
+   "id": "replay",
+   "text": "You replay the clip. Same jacket. Same face.",
+   "a": 7.593,
+   "b": 10.555
+  },
+  {
+   "id": "key",
+   "text": "It unlocks the door with your key.",
+   "a": 10.735,
+   "b": 12.591
+  },
+  {
+   "id": "smile",
+   "text": "Then it looks up at the camera, and smiles.",
+   "a": 12.811,
+   "b": 15.31
+  },
+  {
+   "id": "eleven",
+   "text": "That was eleven minutes ago.",
+   "a": 15.81,
+   "b": 17.549
+  },
+  {
+   "id": "light",
+   "text": "Downstairs, a light clicks on.",
+   "a": 18.049,
+   "b": 19.926
+  },
+  {
+   "id": "text",
+   "text": "You text your brother in the next room: Is someone in the house?",
+   "a": 20.326,
+   "b": 23.586
+  },
+  {
+   "id": "yes",
+   "text": "He answers instantly. Yes. Don't make a sound.",
+   "a": 23.836,
+   "b": 27.071
+  },
+  {
+   "id": "stairs",
+   "text": "The stairs creak.",
+   "a": 27.421,
+   "b": 28.581
+  },
+  {
+   "id": "under",
+   "text": "Another text: It's outside your door. Hide under the bed. Now.",
+   "a": 29.931,
+   "b": 33.408
+  },
+  {
+   "id": "snore",
+   "text": "But through the wall, you can hear your brother snoring.",
+   "a": 33.808,
+   "b": 36.637
+  },
+  {
+   "id": "who",
+   "text": "So who is texting you?",
+   "a": 37.137,
+   "b": 38.663
+  },
+  {
+   "id": "handle",
+   "text": "The door handle starts to turn.",
+   "a": 39.213,
+   "b": 41.088
+  },
+  {
+   "id": "A",
+   "text": "Option A: hide under the bed.",
+   "a": 41.388,
+   "b": 43.283
+  },
+  {
+   "id": "B",
+   "text": "Option B: open the door, and run.",
+   "a": 43.483,
+   "b": 45.755
+  },
+  {
+   "id": "cta",
+   "text": "Comment: A, or B. Only one of them keeps you alive.",
+   "a": 46.035,
+   "b": 49.511
+  }
+ ]
+}

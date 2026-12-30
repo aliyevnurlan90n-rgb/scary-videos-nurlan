@@ -1,0 +1,3 @@
+from doll import *
+for n in ("GothicBed_01","old_bed_frame","ClassicNightstand_01","painted_wooden_cabinet","lightbulb_01","painted_wooden_chair_01","Rockingchair_01","ornate_mirror_01","vintage_grandfather_clock_01"):
+    clear(); e=model(n,(0,0,0)); bpy.context.view_layer.update(); P=[o.matrix_world@Vector(c) for o in bpy.data.objects if o.type=="MESH" for c in o.bound_box]; print("DIM",n,[ (round(min(p[i] for p in P),2),round(max(p[i] for p in P),2)) for i in range(3)],sum(len(o.data.polygons) for o in bpy.data.objects if o.type=="MESH"),[o.name for o in bpy.data.objects if o.type=="MESH"][:5])
